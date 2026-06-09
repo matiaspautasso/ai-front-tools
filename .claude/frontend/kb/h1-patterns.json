@@ -1,0 +1,14 @@
+{
+  "source": "https://h1gallery.com",
+  "lastRefresh": null,
+  "totalAnalyzed": 0,
+  "patterns": [],
+  "formulas": [
+    "verb + outcome",
+    "pain point + solution",
+    "benefit + differentiator",
+    "number + promise",
+    "bold statement"
+  ],
+  "toneDistribution": { "direct": 0, "aspirational": 0, "technical": 0, "playful": 0, "minimal": 0 }
+}

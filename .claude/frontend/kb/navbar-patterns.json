@@ -1,0 +1,9 @@
+{
+  "source": "https://www.navbar.gallery",
+  "lastRefresh": null,
+  "totalAnalyzed": 0,
+  "patterns": [],
+  "navTypes": { "static": 0, "sticky": 0, "transparent-to-solid": 0, "mega-menu": 0, "sidebar": 0 },
+  "mobilePatterns": { "hamburger-drawer": 0, "bottom-sheet": 0, "full-screen": 0 },
+  "ctaPlacement": { "right-end": 0, "inline": 0, "none": 0 }
+}

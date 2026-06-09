@@ -1,0 +1,9 @@
+{
+  "source": "https://www.cta.gallery",
+  "lastRefresh": null,
+  "totalAnalyzed": 0,
+  "patterns": [],
+  "ctaTypes": { "primary": [], "secondary": [], "text-link": [] },
+  "triggers": { "urgency": [], "benefit": [], "social-proof": [], "promise": [] },
+  "toneDistribution": { "direct": 0, "soft": 0, "urgent": 0, "curious": 0 }
+}

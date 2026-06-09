@@ -1,0 +1,12 @@
+{
+  "source": "https://iconify.design",
+  "lastRefresh": null,
+  "selectedSet": null,
+  "mapping": {},
+  "recommendedSets": [
+    { "id": "lucide", "name": "Lucide", "license": "ISC", "free": true, "style": "outline", "reactPackage": "lucide-react" },
+    { "id": "heroicons", "name": "Heroicons", "license": "MIT", "free": true, "style": "outline+solid", "reactPackage": "@heroicons/react" },
+    { "id": "phosphor", "name": "Phosphor Icons", "license": "MIT", "free": true, "style": "multiple-weights", "reactPackage": "@phosphor-icons/react" },
+    { "id": "radix-icons", "name": "Radix Icons", "license": "MIT", "free": true, "style": "outline", "reactPackage": "@radix-ui/react-icons" }
+  ]
+}

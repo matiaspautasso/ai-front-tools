@@ -1,0 +1,11 @@
+{
+  "source": "https://www.footer.design",
+  "lastRefresh": null,
+  "totalAnalyzed": 0,
+  "patterns": [],
+  "styles": { "large-type": 0, "grid-links": 0, "minimal": 0, "dark-full-bleed": 0 },
+  "sections": {
+    "product-links": 0, "company-links": 0, "legal-links": 0,
+    "newsletter": 0, "social-links": 0, "logo-tagline": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "source": "https://supahero.io",
+  "lastRefresh": null,
+  "totalAnalyzed": 0,
+  "patterns": [],
+  "layouts": {
+    "left-copy-right-image": 0, "centered": 0,
+    "full-bleed-image": 0, "split-screen": 0, "video-background": 0
+  },
+  "elements": {
+    "badge": 0, "headline": 0, "subtitle": 0,
+    "cta-primary": 0, "cta-secondary": 0,
+    "product-mockup": 0, "social-proof": 0, "customer-logos": 0
+  },
+  "styles": { "dark-saas": 0, "light-minimal": 0, "gradient": 0, "illustrated": 0 }
+}
