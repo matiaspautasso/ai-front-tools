@@ -1,0 +1,25 @@
+{
+  "product": {
+    "name": null,
+    "description": null,
+    "audience": null,
+    "goal": null
+  },
+  "brand": {
+    "adjectives": [],
+    "reference": null,
+    "avoid": null
+  },
+  "tokens": {
+    "primaryColor": null,
+    "secondaryColor": null,
+    "fontFamily": null,
+    "radius": null,
+    "spacing": null
+  },
+  "styleTokens": null,
+  "styleConflicts": [],
+  "priorities": [],
+  "existingComponents": false,
+  "generatedAt": null
+}
